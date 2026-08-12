@@ -64,5 +64,5 @@ The foundation of reliable production AI is clean, scalable data. I leverage my 
 
 ### Statistics
 
-![Virgiawan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=virgiawanprima&show_icons=true&locale=en&theme=tokyonight)
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=virgiawanprima&theme=tokyonight&layout=compact)
+![GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=virgiawanprima&theme=tokyonight&show_icons=true)
+![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=virgiawanprima&card_width=495&langs_count=7&layout=compact&theme=tokyonight)
