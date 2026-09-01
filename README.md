@@ -59,10 +59,3 @@ The foundation of reliable production AI is clean, scalable data. I leverage my 
 | **Experiment Tracking** | MLflow · Vertex AI Experiments |
 | **Serving & CI/CD** | Vertex AI Prediction · Cloud Run · Docker |
 | **Monitoring** | Vertex AI Model Monitoring · Cloud Monitoring |
-
----
-
-### Statistics
-
-![GitHub stats](https://github-readme-stats-git-masterrst-anuraghazra.vercel.app/api?username=virgiawanprima&theme=tokyonight&show_icons=true)
-![Top Langs](https://github-readme-stats-git-masterrst-anuraghazra.vercel.app/api/top-langs/?username=virgiawanprima&card_width=495&langs_count=7&layout=compact&theme=tokyonight)
