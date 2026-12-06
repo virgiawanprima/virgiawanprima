@@ -1,23 +1,39 @@
-# Virgiawan Prima Rizky
+# Hi, I'm Virgiawan Prima Rizky
 
 **Data Engineer | Data Warehousing & ETL/ELT**
 
 I build ETL and ELT pipelines that turn raw data into tables ready for reporting. My projects focus on incremental loading, dimensional modeling, and data quality checks.
 
-[LinkedIn](https://www.linkedin.com/in/virgiawan-prima-rizky) · [Upwork](https://www.upwork.com/freelancers/~01e10c9585e12d4ce1) · [Email](mailto:virgiawanprimarizky@gmail.com)
+[![Email](https://img.shields.io/badge/-virgiawanprimarizky@gmail.com-dc2626?style=flat&labelColor=dc2626&logo=gmail&logoColor=white)](mailto:virgiawanprimarizky@gmail.com)
+[![Upwork](https://img.shields.io/badge/-Upwork-14a800?style=flat&labelColor=14a800&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01e10c9585e12d4ce1)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0284c7?style=flat&labelColor=0284c7&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/virgiawan-prima-rizky)
+[![Profile views](https://komarev.com/ghpvc/?username=virgiawanprima&color=blue&label=Profile%20Views)](https://github.com/virgiawanprima)
+[![GitHub followers](https://img.shields.io/github/followers/virgiawanprima?label=GitHub%20Followers)](https://github.com/virgiawanprima?tab=followers)
 
-## Featured projects
+---
 
-### [E-commerce ELT pipeline](https://github.com/virgiawanprima/ecommerce-etl-airflow-bigquery)
+### Data Warehousing & ETL/ELT Stack
 
-Orchestrates incremental loads of Olist e-commerce data with Apache Airflow, applies data quality checks, and models the data in a BigQuery star schema for reporting.
+*Incremental loading · Dimensional modeling · Data quality*
 
-### [DNS telemetry pipeline](https://github.com/virgiawanprima/dns-telemetry-pipeline)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-44739F?style=for-the-badge)
 
-A pipeline that processes 11.7 million DNS messages with DuckDB and Parquet, builds analytics models with dbt, and validates data with Pandera.
+| Layer | Tools and techniques |
+|---|---|
+| **Warehousing & modeling** | BigQuery, SQL, dbt, star schemas |
+| **Orchestration & loading** | Apache Airflow, Python, incremental loads |
+| **Processing & validation** | DuckDB, Apache Parquet, Pandera |
 
-## Data engineering stack
+---
 
-- **Warehousing and modeling:** BigQuery, SQL, dbt, and dimensional modeling.
-- **Pipeline orchestration:** Apache Airflow and Python.
-- **Processing and validation:** DuckDB, Parquet, and Pandera.
+### Featured Projects
+
+| Project | What it does |
+|---|---|
+| **[E-commerce ELT pipeline](https://github.com/virgiawanprima/ecommerce-etl-airflow-bigquery)** | Loads Olist e-commerce data incrementally with Apache Airflow, applies data quality checks, and models the data in a BigQuery star schema for reporting. |
+| **[DNS telemetry pipeline](https://github.com/virgiawanprima/dns-telemetry-pipeline)** | Processes 11.7 million DNS messages with DuckDB and Parquet, builds analytics models with dbt, and validates data with Pandera. |
