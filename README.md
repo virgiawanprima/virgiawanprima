@@ -22,12 +22,17 @@ I build ETL and ELT pipelines that turn raw data into tables ready for reporting
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-44739F?style=for-the-badge)
+![dlt](https://img.shields.io/badge/dlt-475569?style=for-the-badge)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+![Great Expectations (GX)](https://img.shields.io/badge/Great_Expectations_%28GX%29-E65100?style=for-the-badge)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white)
 
 | Layer | Tools and techniques |
 |---|---|
-| **Warehousing & modeling** | BigQuery, SQL, dbt, star schemas |
-| **Orchestration & loading** | Apache Airflow, Python, incremental loads |
-| **Processing & validation** | DuckDB, Apache Parquet, Pandera |
+| **Warehousing & modeling** | BigQuery, SQL, dbt (including dbt-duckdb), star schemas |
+| **Orchestration & loading** | Apache Airflow, Python, dlt (data load tool), incremental loads |
+| **Processing & validation** | DuckDB, Apache Parquet, Pandera, Great Expectations (GX) |
+| **BI & reporting** | Metabase |
 
 ---
 
