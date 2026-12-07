@@ -14,7 +14,7 @@ I build ETL and ELT pipelines that turn raw data into tables ready for reporting
 
 ### Data Warehousing & ETL/ELT Stack
 
-*Incremental loading · Dimensional modeling · Data quality*
+*Incremental loading · Dimensional modeling · Data quality · Observability*
 
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
@@ -24,15 +24,22 @@ I build ETL and ELT pipelines that turn raw data into tables ready for reporting
 ![SQL](https://img.shields.io/badge/SQL-44739F?style=for-the-badge)
 ![dlt](https://img.shields.io/badge/dlt-475569?style=for-the-badge)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Great Expectations (GX)](https://img.shields.io/badge/Great_Expectations_%28GX%29-E65100?style=for-the-badge)
 ![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 | Layer | Tools and techniques |
 |---|---|
-| **Warehousing & modeling** | BigQuery, SQL, dbt (including dbt-duckdb), star schemas |
+| **Warehousing & databases** | BigQuery, DuckDB, PostgreSQL, SQL, dbt (`dbt-duckdb`), star schemas |
 | **Orchestration & loading** | Apache Airflow, Python, dlt (data load tool), incremental loads |
-| **Processing & validation** | DuckDB, Apache Parquet, Pandera, Great Expectations (GX) |
+| **Processing & validation** | Apache Parquet, Great Expectations (GX), dbt Tests, Pandera |
 | **BI & reporting** | Metabase |
+| **Observability & monitoring** | Prometheus, Grafana (Alerting, Loki, Alloy), StatsD |
+| **Testing & infrastructure** | pytest, Ruff, Docker Compose, GitHub Actions, Git |
 
 ---
 
